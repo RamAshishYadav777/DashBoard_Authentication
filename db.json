@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "34d2",
+      "name": "RAM ASHISH YADAV",
+      "email": "ak41459035@gmail.com",
+      "password": "1234567",
+      "terms": true
+    }
+  ],
+  "products": [
+    {
+      "id": "9b70",
+      "category": "Electronics",
+      "description": "The first iPhone to feature an aerospace‐grade titanium design making these our lightest Pro models ever. go for it",
+      "image": "https://images.pexels.com/photos/29020349/pexels-photo-29020349.jpeg",
+      "price": 100000,
+      "name": "iPhone 20 pro"
+    },
+    {
+      "id": "533c",
+      "category": "Vehicles",
+      "description": "Jeep Compass - Explore the new Jeep Compass Trail Edition, starting at ₹25.41 Lakh*. Discover Jeep Compass",
+      "image": "https://images.pexels.com/photos/5691339/pexels-photo-5691339.jpeg",
+      "price": 200000,
+      "name": "Jeep"
+    },
+    {
+      "id": "07d3",
+      "category": "Electronics",
+      "description": "Shop DSLR, Mirrorless, Instant & Action cameras during the Amazon Great Freedom Festival Sale.",
+      "image": "https://images.pexels.com/photos/90946/pexels-photo-90946.jpeg",
+      "price": 150000,
+      "name": "Camera"
+    },
+    {
+      "id": "3177",
+      "category": "Other",
+      "description": "Shop best quality SS cricket kits at best prices from SS cricket store. Choose from wide range of SS kit by top cricket bat.",
+      "image": "https://images.pexels.com/photos/3628912/pexels-photo-3628912.jpeg",
+      "price": "30000",
+      "name": "Cricket Kit"
+    }
+  ]
+}
